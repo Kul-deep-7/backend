@@ -1,0 +1,4 @@
+node_modules
+.env
+
+//we use .gitignore file to ignore certain files and directories from being tracked by git version control system.
